@@ -14,7 +14,7 @@
 
 - Los fin de semana no son laborables. No se trabaja ni los fin de semana ni los festivos. 
 
-- Mal uso de las tipeline. Entre paréntesis se pone DOCREADME. No se pone el tipo entre paréntesis. 
+- Mal uso de las tipeline. Entre paréntesis se pone DOC. No se pone el tipo entre paréntesis. 
 
 - Al tener tanto tiempo trabajado en el S1. Debemos reducir el alcance, valorar si vamos a llegar o no y replanificar, para ello es interesante verse la TEORY PILL de replanificaciones.
 
