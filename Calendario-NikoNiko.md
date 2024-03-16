@@ -1,11 +1,11 @@
 Algunas de las emociones:    
- 😄 Buen día
- 😐 Regular
- 💀 Malo malo 
- 😔 Triste
- 😫 Agotado / Estresado
- 😴 Cansado / Necesito descansar
- 😊 Satisfecho / Contento
+ - 😄 Buen día
+ - 😐 Regular
+ - 💀 Malo malo 
+ - 😔 Triste
+ - 😫 Agotado / Estresado
+ - 😴 Cansado / Necesito descansar
+ - 😊 Satisfecho / Contento
 
 
 Semana 11 al 17 de marzo de 2024.
