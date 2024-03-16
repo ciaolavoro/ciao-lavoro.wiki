@@ -26,7 +26,7 @@
 
 - Poner solo el prompt en el documento de IA Prompts, luego pasar el enlace correspondiente.
 
-- Hay que hacer un Commitment Agreement para los pilot users. Siempre tiene un estado y una version. Si hay 4 usuarios pilot, hay 4 versiones. 
+- Hay que hacer un Commitment Agreement para los pilot users. Siempre tiene un estado y una version. Si hay 4 usuarios pilot, hay 4 acuerdos. 
 
 - Usar versionado semántico. 
 
