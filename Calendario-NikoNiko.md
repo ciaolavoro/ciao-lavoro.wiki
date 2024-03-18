@@ -19,7 +19,7 @@ Algunas de las emociones:
 | Diego     |     😫   |     😫    |     😫   |     😫    |    💀    |     😐    |           |
 | Fran      |           |           |           |           |           |           |           |
 | Javier    |           |     😊    |           |     😄   |     😄    |    💀     |   😄     |
-| Joaquín   |           |           |           |           |           |           |           |
+| Joaquín   |           |     😊    |     😄   |     😫    |           |    😊     |   😄     |
 | José Luis |           |           |           |           |           |           |           |
 | Pablo C.  |           |           |           |           |           |           |           |
 | Pablo M.  |           |           |           |           |           |           |           |
