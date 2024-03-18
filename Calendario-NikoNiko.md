@@ -15,12 +15,12 @@ Algunas de las emociones:
 | Adrián    |           |           |           |           |           |           |           |
 | Antonio   |           |           |           |           |           |           |           |
 | Alex      |           |    😄     |           |     😄   |   😫      |   😐     |    😫      |
-| Álvaro    |           |     😐      |           |     😐      |     😄      |     😐      |     😄      |
+| Álvaro    |     😐      |           |     😐      |     😄      |     😐      |     😄      |           |
 | Diego     |     😫    |     😫   |     😫    |    💀    |     😐    |           |     😫   |
-| Fran      |           |     😄    |     😐    |     😊   |    😊     |     😫   |           |
-| Javier    |           |     😊    |           |     😄   |     😄    |    💀     |   😄     |
-| Joaquín   |           |     😊    |     😄   |     😫    |           |    😊     |   😄     |
-| José Luis |           |    😄     |           |     😄   |    😄     |      😫     |           |
+| Fran      |     😄    |     😐    |     😊   |    😊     |     😫   |           |           |
+| Javier    |     😊    |           |     😄   |     😄    |    💀     |   😄     |           |
+| Joaquín   |     😊    |     😄   |     😫    |           |    😊     |   😄     |           |
+| José Luis |    😄     |           |     😄   |    😄     |      😫     |           |           |
 | Pablo C.  |           |           |           |           |           |           |           |
 | Pablo M.  |           |           |           |           |           |           |           |
 | Samuel    |     😄   |    😄     |      😊   |     😫   |      😔   |     😄    |     😄    |
