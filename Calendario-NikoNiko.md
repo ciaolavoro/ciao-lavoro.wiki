@@ -10,17 +10,17 @@ Algunas de las emociones:
 
 # Semana 11 al 17 de marzo de 2024.
 
-| Miembro   |  Lunes    |  Martes   | Miércoles |  Jueves   |  Viernes  |  Sábado   |  Domingo  |
+| Miembro   |   Martes   | Miércoles |  Jueves   |  Viernes  |  Sábado   |  Domingo  |  Lunes    |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
 | Adrián    |           |           |           |           |           |           |           |
 | Antonio   |           |           |           |           |           |           |           |
-| Alex      |           |    😄     |           |     😄   |   😫      |   😐     |           |
+| Alex      |           |    😄     |           |     😄   |   😫      |   😐     |    😫      |
 | Álvaro    |           |     😐      |           |     😐      |     😄      |     😐      |     😄      |
-| Diego     |     😫   |     😫    |     😫   |     😫    |    💀    |     😐    |           |
+| Diego     |     😫    |     😫   |     😫    |    💀    |     😐    |           |     😫   |
 | Fran      |           |     😄    |     😐    |     😊   |    😊     |     😫   |           |
 | Javier    |           |     😊    |           |     😄   |     😄    |    💀     |   😄     |
 | Joaquín   |           |     😊    |     😄   |     😫    |           |    😊     |   😄     |
 | José Luis |           |    😄     |           |     😄   |    😄     |      😫     |           |
 | Pablo C.  |           |           |           |           |           |           |           |
 | Pablo M.  |           |           |           |           |           |           |           |
-| Samuel    |     😄    |     😄   |    😄     |      😊   |     😫   |      😔   |     😄    |
+| Samuel    |     😄   |    😄     |      😊   |     😫   |      😔   |     😄    |     😄    |
