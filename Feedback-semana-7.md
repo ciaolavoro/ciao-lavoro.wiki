@@ -36,11 +36,11 @@
 
 ### Proyecto:
 - Comprobar si hay alguna forma de verificar que se cumpla la gestión de la configuración
-Asociar el Costumer Agreement al desarrollo del servicio. Contrato de uso o alquiler de servicios como los servicios en la nube.
-Tener en cuenta el impacto legal del proyecto (el usuario al registrarse debe aceptar los términos legales de uso y la política de protección de datos, las cuales debemos elaborar evitando políticas abusivas).
-Acuerdo de compromiso interno entre los miembros del equipo.
-Acuerdo de usuarios piloto.
-Implementar una API que valide que los correos usados para registrarse sean reales.
+- Asociar el Costumer Agreement al desarrollo del servicio. Contrato de uso o alquiler de servicios como los servicios en la nube.
+- Tener en cuenta el impacto legal del proyecto (el usuario al registrarse debe aceptar los términos legales de uso y la política de protección de datos, las cuales debemos elaborar evitando políticas abusivas).
+- Acuerdo de compromiso interno entre los miembros del equipo.
+- Acuerdo de usuarios piloto.
+- Implementar una API que valide que los correos usados para registrarse sean reales.
 
 
 
