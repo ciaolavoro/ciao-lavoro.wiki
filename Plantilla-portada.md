@@ -2,6 +2,7 @@
 
 ## CIAOLAVORO
 **Grupo 6**
+<br>
 **Entregable: Sprint 2**
 
 ## Miembros del equipo y contribuciones
