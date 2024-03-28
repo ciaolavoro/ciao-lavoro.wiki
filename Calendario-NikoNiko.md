@@ -8,7 +8,7 @@ Algunas de las emociones:
  - 😊 Satisfecho / Contento
 
 
-# Semana 11 al 17 de marzo de 2024.
+# Semana 12 al 18 de marzo de 2024.
 
 | Miembro   |   Martes   | Miércoles |  Jueves   |  Viernes  |  Sábado   |  Domingo  |  Lunes    |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
@@ -24,3 +24,22 @@ Algunas de las emociones:
 | Pablo C.  |    😄       |     😴      |           |      😊     |           |     😫      |      😫     |
 | Pablo M.  |    😫    |     😫    |     😫    |    😐    |     😊    |     😊    |    😊    |
 | Samuel    |     😄   |    😄     |      😊   |     😫   |      😔   |     😄    |     😄    |
+
+
+# Semana 19 al 25 de marzo de 2024.
+
+| Miembro   |   Martes   | Miércoles |  Jueves   |  Viernes  |  Sábado   |  Domingo  |  Lunes    |
+|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| Adrián    |           |           |           |           |           |           |           |
+| Antonio   |           |           |           |           |           |           |           |
+| Alex      |      😴     |      😄     |    😄       |    😫/💀       |     💀      |     😔      |           |
+| Álvaro    |           |           |           |           |           |           |           |
+| Diego     |           |           |           |           |           |           |           |
+| Fran      |           |           |           |           |           |           |           |
+| Javier    |           |           |           |           |           |           |           |
+| Joaquín   |           |           |           |           |           |           |           |
+| José Luis |           |           |           |           |           |           |           |
+| Pablo C.  |           |           |           |           |           |           |           |
+| Pablo M.  |           |           |           |           |           |           |           |
+| Samuel    |           |           |           |           |           |           |           |
+
