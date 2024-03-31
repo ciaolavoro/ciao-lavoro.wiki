@@ -35,7 +35,7 @@ Algunas de las emociones:
 | Alex      |      😴     |      😄     |    😄       |    😫/💀       |     💀      |     😔      |           |
 | Álvaro    |       💀    |        💀   |       😄    |     😊      |      😫     |    😊       |      😫     |
 | Diego     |      😊     |      😊     |    😄     |     😐   |     😫      |      😫     |    😴     |
-| Fran      |           |           |           |           |           |           |           |
+| Fran      |      😫    |     😫      |      😊     |        😊   |          😴 |        😴   |           |
 | Javier    |       😄    |      😫     |      😊     |        😊   |          😫 |        😫   |        😴   |
 | Joaquín   |      😫     |      😊     |           |           |           |           |           |
 | José Luis |     😫      |         😄     |        😄      |     😄        |       😫      |         😄     |           |
