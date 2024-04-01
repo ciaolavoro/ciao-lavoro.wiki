@@ -38,7 +38,7 @@ Algunas de las emociones:
 | Fran      |      😫    |     😫      |      😊     |        😊   |          😴 |        😴   |           |
 | Javier    |       😄    |      😫     |      😊     |        😊   |          😫 |        😫   |        😴   |
 | Joaquín   |      😫     |      😊     |           |      😐     |      😄     |           |           |
-| José Luis |     😫      |         😄     |        😄      |     😄        |       😫      |         😄     |           |
+| José Luis |     😫      |         😄     |        😄      |     😄        |       😫      |         😄     |    😴     |
 | Pablo C.  |       💀    |       💀    |           |    😊       |       😊    |     😫      |      💀     |
 | Pablo M.  |     😄      |     😫      |     😫      |     😊      |      😊     |      😊     |      😊     |
 | Samuel    |      😄     |      😄     |     😐      |      💀     |       😊    |      😊     |      😊     |
