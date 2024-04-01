@@ -27,7 +27,9 @@ Hay que asignar a la mayoría del equipo a las tareas obligatorias del sprint (u
 
 **STORY BOARDS**
 - Ilustración de los elementos a incluir en un video promocional. Suelen ser paneles tipo cómics y muestra escena a escena la historia. Debajo se puede poner diálogo. 
-  Ejemplo:
+  
+Ejemplo:
+
 ![image](https://github.com/ciaolavoro/ciao-lavoro/assets/72520174/21782fed-fa64-42a9-8ad6-3087e54afd24)
 
 
@@ -91,4 +93,8 @@ Según DIJKSTRA: El testing se usa para la presencia de bugs, pero NUNCA para de
 
 **Theory Pill acuerdos de cliente – Customer Agreement**
 
-¿Qué es un acuerdo de cliente? Es un conjunto de acuerdos legales que regula el uso del cliente en los servicios. Todos estos documentos se escriben en lenguaje natural y define los derechos y responsabilidades de las personas involucradas. Suele presentarse en la fase de registro y es esencial que el usuario lo firme (o sea que marque la casilla). Esto debe ser obligatorio. Obligatorio la descripción del servicio, términos legales y pricing. Hay que tener cuidado con las cláusulas abusivas. CLAUDETTE es capaz de analizar textos en inglés y detectar cláusulas abusivas.
+¿Qué es un acuerdo de cliente? Es un conjunto de acuerdos legales que regula el uso del cliente en los servicios. 
+Todos estos documentos se escriben en lenguaje natural y define los derechos y responsabilidades de las personas involucradas. 
+Suele presentarse en la fase de registro y es esencial que el usuario lo firme (o sea que marque la casilla). 
+Esto debe ser obligatorio. Obligatorio la descripción del servicio, términos legales y pricing. 
+Hay que tener cuidado con las cláusulas abusivas. CLAUDETTE es capaz de analizar textos en inglés y detectar cláusulas abusivas.
