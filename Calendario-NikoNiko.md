@@ -49,7 +49,7 @@ Algunas de las emociones:
 | Miembro   |   Martes   | Miércoles |  Jueves   |  Viernes  |  Sábado   |  Domingo  |  Lunes    |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
 | Adrián    |     😴    |           |           |     😄   |   😄      |  😐      |   😐     |
-| Antonio   |           |           |           |           |          |           |          |
+| Antonio   |      😄     |       😄    |     😄      |     😄      |    😄      |    😄       |       😄   |
 | Alex      |      💀     |           |           |      😫     |      😴     |      😊     |     😄      |
 | Álvaro    |      💀     |      😊    |     😄      |       😊    |     😄     |           |     😊      |
 | Diego     |      😔     |           |         |        |      😐     |      😊     |     😄    |
