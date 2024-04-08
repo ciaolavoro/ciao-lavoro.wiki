@@ -58,6 +58,6 @@ Algunas de las emociones:
 | Joaquín   |           |          |           |           |           |           |           |
 | José Luis |           |             |              |             |             |              |         |
 | Pablo C.  |           |           |           |           |           |           |           |
-| Pablo M.  |           |           |           |           |           |           |           |
+| Pablo M.  |    💀     |    😴    |    😫     |    😄    |   😊     |    😊     |    😊     |
 | Samuel    |           |           |           |           |           |           |           |
 
