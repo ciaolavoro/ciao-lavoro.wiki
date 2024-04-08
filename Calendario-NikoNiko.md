@@ -57,7 +57,7 @@ Algunas de las emociones:
 | Javier    |     💀      |           |           |           |           |           |           |
 | Joaquín   |           |          |           |           |           |           |           |
 | José Luis |           |             |              |             |             |              |         |
-| Pablo C.  |           |           |           |           |           |           |           |
+| Pablo C.  |     💀        |           |           |      😄     |     😫      |   💀        |     😊      |
 | Pablo M.  |    💀     |    😴    |    😫     |    😄    |   😊     |    😊     |    😊     |
 | Samuel    |           |           |           |           |           |           |           |
 
