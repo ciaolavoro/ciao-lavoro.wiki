@@ -78,3 +78,20 @@ Algunas de las emociones:
 | Pablo C.  |           |           |           |           |           |           |  
 | Pablo M.  |           |           |           |           |           |           |   
 | Samuel    |           |           |           |           |           |           |  
+
+# Semana 14 al 21 de abril de 2024. Feria de abril (NO OBLIGATORIO TRABAJAR) 
+
+| Miembro   |   Lunes   |   Martes  |  Miercoles|  Jueves   |  Viernes  |  Sábado   |  Domingo  |
+|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| Adrián    |           |           |           |           |           |           |           |  
+| Antonio   |           |           |           |           |           |           |           | 
+| Alex      |           |           |    😊     |           |    😐    |     😫/💀    |           |
+| Álvaro    |           |           |           |           |           |           |           |
+| Diego     |           |           |           |           |           |           |           |
+| Fran      |           |           |           |           |           |           |           |
+| Javier    |           |           |           |           |           |           |           |
+| Joaquín   |           |           |           |           |           |           |           |
+| José Luis |           |           |           |           |           |           |           | 
+| Pablo C.  |           |           |           |           |           |           |           |  
+| Pablo M.  |           |           |           |           |           |           |           |   
+| Samuel    |           |           |           |           |           |           |           | 
