@@ -72,7 +72,7 @@ Algunas de las emociones:
 | Álvaro    |           |           |           |           |           |           |
 | Diego     |      😄  |    😄     |     😄    |     😫   |     💀   |    😄     |
 | Fran      |           |           |           |           |           |           |
-| Javier    |           |           |           |           |           |           |
+| Javier    |        😄   |     😄      |    😄       |        😄   |      😄     |       😄    |
 | Joaquín   |           |           |           |           |           |           |
 | José Luis |           |           |           |           |           |           |  
 | Pablo C.  |           |           |           |           |           |           |  
@@ -89,7 +89,7 @@ Algunas de las emociones:
 | Álvaro    |           |           |           |           |           |           |           |
 | Diego     |           |           |           |           |           |           |           |
 | Fran      |           |           |           |           |           |           |           |
-| Javier    |           |           |           |           |           |           |           |
+| Javier    |     😄      |     😄      |     😫      |       😄    |      😄     |       😄    |      😄     |
 | Joaquín   |           |           |           |           |           |           |           |
 | José Luis |           |           |           |           |           |           |           | 
 | Pablo C.  |           |           |           |           |           |           |           |  
