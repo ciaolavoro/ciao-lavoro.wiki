@@ -61,3 +61,20 @@ Algunas de las emociones:
 | Pablo M.  |    💀     |    😴    |    😫     |    😄    |   😊     |    😊     |    😊     |
 | Samuel    |        😄   |      😄     |       😄    |      😄     |      😄     |      😄     |     😊      |
 
+
+# Semana 9 al 14 de abril de 2024.
+
+| Miembro   |   Martes  | Miércoles |  Jueves   |  Viernes  |  Sábado   |  Domingo  |
+|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| Adrián    |           |           |           |           |           |           |    
+| Antonio   |           |           |           |           |           |           | 
+| Alex      |           |           |           |           |           |           |
+| Álvaro    |           |           |           |           |           |           |
+| Diego     |      😄  |      😄     |      😄     |      😫   |     💀   |    😄     |
+| Fran      |           |           |           |           |           |           |
+| Javier    |           |           |           |           |           |           |
+| Joaquín   |           |           |           |           |           |           |
+| José Luis |           |           |           |           |           |           |  
+| Pablo C.  |           |           |           |           |           |           |  
+| Pablo M.  |           |           |           |           |           |           |   
+| Samuel    |           |           |           |           |           |           |  
