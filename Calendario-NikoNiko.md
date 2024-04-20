@@ -77,7 +77,7 @@ Algunas de las emociones:
 | José Luis |           |           |           |           |           |           |  
 | Pablo C.  |           |           |           |           |           |           |  
 | Pablo M.  |           |           |           |           |           |           |   
-| Samuel    |           |           |           |           |           |           |  
+| Samuel    |      😄     |       😄    |       😐    |   😄        |      😄     |       😄    |  
 
 # Semana 14 al 21 de abril de 2024. Feria de abril (NO OBLIGATORIO TRABAJAR) 
 
@@ -94,4 +94,4 @@ Algunas de las emociones:
 | José Luis |           |           |           |           |           |           |           | 
 | Pablo C.  |           |           |           |           |           |           |           |  
 | Pablo M.  |           |           |           |           |           |           |           |   
-| Samuel    |           |           |           |           |           |           |           | 
+| Samuel    |       😄    |       😄    |       😄    |    😄       |        😄   |        😄   |      😄     | 
