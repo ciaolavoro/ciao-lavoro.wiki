@@ -79,7 +79,7 @@ Algunas de las emociones:
 | Pablo M.  |           |           |           |           |           |           |   
 | Samuel    |      😄     |       😄    |       😐    |   😄        |      😄     |       😄    |  
 
-# Semana 14 al 21 de abril de 2024. Feria de abril (NO OBLIGATORIO TRABAJAR) 
+# Semana 15 al 21 de abril de 2024. Feria de abril (NO OBLIGATORIO TRABAJAR) 
 
 | Miembro   |   Lunes   |   Martes  |  Miércoles|  Jueves   |  Viernes  |  Sábado   |  Domingo  |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
