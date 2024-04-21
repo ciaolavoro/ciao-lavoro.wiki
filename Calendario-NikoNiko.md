@@ -71,7 +71,7 @@ Algunas de las emociones:
 | Alex      |       😄 |    😊     |    😐     |    💀    |           |    😊     |
 | Álvaro    |        😊   |      😐     |       😊    |      💀     |           |           |
 | Diego     |      😄  |    😄     |     😄    |     😫   |     💀   |    😄     |
-| Fran      |           |           |           |           |           |           |
+| Fran      |           |      😊    |     😄      |           |      😐      |      😫     |
 | Javier    |        😄   |     😄      |    😄       |        😄   |      😄     |       😄    |
 | Joaquín   |     😊      |     😊      |           |           |     😐      |      😴     |
 | José Luis |           |           |           |           |           |           |  
@@ -88,7 +88,7 @@ Algunas de las emociones:
 | Alex      |           |           |    😊     |           |    😐    |     😫/💀    |           |
 | Álvaro    |           |           |           |           |           |     😄      |      😄     |
 | Diego     |           |           |           |           |           |           |           |
-| Fran      |           |           |           |           |           |           |           |
+| Fran      |           |           |           |           |           |         😐       |    😊     |
 | Javier    |     😄      |     😄      |     😫      |       😄    |      😄     |       😄    |      😄     |
 | Joaquín   |           |           |           |           |           |           |           |
 | José Luis |     😄      |           |     😊      |           |     😄      |           |           | 
