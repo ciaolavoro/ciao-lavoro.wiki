@@ -81,7 +81,7 @@ Algunas de las emociones:
 
 # Semana 14 al 21 de abril de 2024. Feria de abril (NO OBLIGATORIO TRABAJAR) 
 
-| Miembro   |   Lunes   |   Martes  |  Miercoles|  Jueves   |  Viernes  |  Sábado   |  Domingo  |
+| Miembro   |   Lunes   |   Martes  |  Miércoles|  Jueves   |  Viernes  |  Sábado   |  Domingo  |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
 | Adrián    |           |           |           |           |           |           |           |  
 | Antonio   |           |           |           |           |           |           |           | 
@@ -91,7 +91,7 @@ Algunas de las emociones:
 | Fran      |           |           |           |           |           |           |           |
 | Javier    |     😄      |     😄      |     😫      |       😄    |      😄     |       😄    |      😄     |
 | Joaquín   |           |           |           |           |           |           |           |
-| José Luis |           |           |           |           |           |           |           | 
+| José Luis |     😄      |           |     😊      |           |     😄      |           |           | 
 | Pablo C.  |           |           |      😄     |     😐      |      😐     |     😄      |     😐      |  
 | Pablo M.  |           |           |           |           |           |           |           |   
 | Samuel    |       😄    |       😄    |       😄    |    😄       |        😄   |        😄   |      😄     | 
