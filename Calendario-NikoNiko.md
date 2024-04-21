@@ -66,7 +66,7 @@ Algunas de las emociones:
 
 | Miembro   |   Martes  | Miércoles |  Jueves   |  Viernes  |  Sábado   |  Domingo  |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| Adrián    |           |           |           |           |           |           |    
+| Adrián    |  😊      |           |    💀     |     💀    |           |  😊       |    
 | Antonio   |           |           |           |           |           |           | 
 | Alex      |       😄 |    😊     |    😐     |    💀    |           |    😊     |
 | Álvaro    |        😊   |      😐     |       😊    |      💀     |           |           |
@@ -83,7 +83,7 @@ Algunas de las emociones:
 
 | Miembro   |   Lunes   |   Martes  |  Miércoles|  Jueves   |  Viernes  |  Sábado   |  Domingo  |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| Adrián    |           |           |           |           |           |           |           |  
+| Adrián    |    😊    |      😊   |           |           |     😐    |     😊    |   😄     |  
 | Antonio   |           |           |           |           |           |           |           | 
 | Alex      |           |           |    😊     |           |    😐    |     😫/💀    |           |
 | Álvaro    |           |           |           |           |           |     😄      |      😄     |
