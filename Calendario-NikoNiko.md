@@ -76,7 +76,7 @@ Algunas de las emociones:
 | Joaquín   |     😊      |     😊      |           |           |     😐      |      😴     |
 | José Luis |           |           |           |           |           |           |  
 | Pablo C.  |       😊    |     😊      |     😐      |     💀      |     😄      |  😄         |  
-| Pablo M.  |           |           |           |           |           |           |   
+| Pablo M.  |      😫     |      😫     |     💀      |     😊      |       😊    |     😊      |   
 | Samuel    |      😄     |       😄    |       😐    |   😄        |      😄     |       😄    |  
 
 # Semana 15 al 21 de abril de 2024. Feria de abril (NO OBLIGATORIO TRABAJAR) 
@@ -93,5 +93,5 @@ Algunas de las emociones:
 | Joaquín   |           |           |           |           |           |           |           |
 | José Luis |     😄      |           |     😊      |           |     😄      |           |           | 
 | Pablo C.  |           |           |      😄     |     😐      |      😐     |     😄      |     😐      |  
-| Pablo M.  |           |           |           |           |           |           |           |   
+| Pablo M.  |    😄       |      😄     |      😄     |      😄     |     😄      |       😄    |     😐      |   
 | Samuel    |       😄    |       😄    |       😄    |    😄       |        😄   |        😄   |      😄     | 
