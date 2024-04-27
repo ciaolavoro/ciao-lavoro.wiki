@@ -50,3 +50,23 @@ Charla de Treasure “Cómo hablar para que la gente te quiera escuchar”. Ayud
 - No subir a youtube los anuncios o demos, puede dar muchos problemas. (Cohabify)
 - Mucho texto en las presentaciones. Recortar. La presentación es un apoyo visual a lo que se presenta. No son notas para prácticamente leer.  (Cohabify)
 - Tener métricas y umbrales para medir si solucionamos los problemas y tener fechas.  ES IMPORTANTE. IMPLICA SUSPENSO. 
+
+
+# Para la proxima presentación
+ 2 presentaciones distintas: máx. 10 minutos, ensayar el WPL. Resto del tiempo, 5 mins, más detalles sobre el PPL.
+## 1º Presentación (WPL ensayo):  
+ - ¿De qué va el proyecto? Killer opener, video usuarios/cliente máx 1 minuto
+- ¿Qué hace el proyecto? Demo (datos realistas).
+- ¿Hay competencia? Análisis competidores, diferencias (dejar claras).
+- ¿Quién hay detrás? Equipo de desarrollo.
+- ¿Podría ser rentable el proyecto? Planes de precio, resumen de costes, resumen de plan de negocio, oportunidades de inversión (meter anuncio para inversores, máx 1 minuto entiendo, de qué va el proyecto, captar inversión, dar opciones de inversiones)
+- ¿Dónde puedo ver más información? Link a landing page, email, datos de contacto. 
+
+## 2º Presentación (marketing): 
+- Plan de marketing
+- Caracterizacion de audiencia (a quien va dirijido, segmentacion: minimo dos perfiles de persona) 
+- Optimización seo (Search Engine Optimization). 
+- Campaña de lanzamiento a corto plazo  
+- Pensar en partnership, asociaciones
+- Community management (pildora teórica, Objetivos redes sociales, responsable, impresiones que queremos conseguir…)
+- Uso de las IA
