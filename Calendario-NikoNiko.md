@@ -112,4 +112,4 @@ Algunas de las emociones:
 | José Luis |     😊      |           |           |     😊      |           |     😫        |      😫       | 
 | Pablo C.  |      😊     |      😊     |      😊     |      😊     |     😊      |     😊      |     😊      |  
 | Pablo M.  |     😊      |      😊     |      😊     |     😊      |     😊      |     😊      |     😊      |   
-| Samuel    |           |           |           |           |           |           |           | 
+| Samuel    |       😊    |      😴     |      😊     |     😊      |       😊    |    😄       |     😫      | 
