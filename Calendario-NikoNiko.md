@@ -104,7 +104,7 @@ Algunas de las emociones:
 | Adrián    |        |         |           |           |         |         |        |  
 | Antonio   |      😊     |      😊     |      😊     |      😊     |      😊     |      😊     |     😊      | 
 | Alex      |      😊     |      😊     |   😊      |     😊      |      😊  |    😊     |   😊        |
-| Álvaro    |           |           |           |           |           |           |           |
+| Álvaro    |      😊     |      😊     |    😊      |      😊     |      😊     |      😊     |       😊    |
 | Diego     |           |           |           |           |           |           |           |
 | Fran      |           |           |           |           |           |                |         |
 | Javier    |      😊     |    😊       |   😊        |   😊        |   😊        |     😊      |   😊        |
