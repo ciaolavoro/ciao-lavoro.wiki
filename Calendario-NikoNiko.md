@@ -95,3 +95,21 @@ Algunas de las emociones:
 | Pablo C.  |           |           |      😄     |     😐      |      😐     |     😄      |     😐      |  
 | Pablo M.  |    😄       |      😄     |      😄     |      😄     |     😄      |       😄    |     😐      |   
 | Samuel    |       😄    |       😄    |       😄    |    😄       |        😄   |        😄   |      😄     | 
+
+
+# Semana 23 al 29 de abril de 2024. (Primera semana PPL)
+
+| Miembro   |   Martes   |   Miércoles|  Jueves   |  Viernes  |  Sábado   |  Domingo  |  Lunes |
+|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| Adrián    |        |         |           |           |         |         |        |  
+| Antonio   |      😊     |      😊     |      😊     |      😊     |      😊     |      😊     |     😊      | 
+| Alex      |           |           |         |           |        |         |           |
+| Álvaro    |           |           |           |           |           |           |           |
+| Diego     |           |           |           |           |           |           |           |
+| Fran      |           |           |           |           |           |                |         |
+| Javier    |           |           |           |           |           |           |           |
+| Joaquín   |           |           |           |           |           |           |           |
+| José Luis |           |           |           |           |           |           |           | 
+| Pablo C.  |           |           |           |           |           |           |           |  
+| Pablo M.  |           |           |           |           |           |           |           |   
+| Samuel    |           |           |           |           |           |           |           | 
