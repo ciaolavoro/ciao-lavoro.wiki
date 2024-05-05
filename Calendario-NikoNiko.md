@@ -119,7 +119,7 @@ Algunas de las emociones:
 
 | Miembro   |   Martes   |   Miércoles|  Jueves   |  Viernes  |  Sábado   |  Domingo  |  Lunes |
 |-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| Adrián    |           |           |           |           |           |           |           |  
+| Adrián    |     😊      |           |    😊       |           |           |    😊   |           |  
 | Antonio   |      😊    |       😊 |      😊   |      😊  |     😊    |      😊  |     😊    | 
 | Alex      |           |           |           |           |           |           |           |
 | Álvaro    |           |           |           |           |           |           |           |
