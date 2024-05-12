@@ -131,3 +131,21 @@ Algunas de las emociones:
 | Pablo C.  |      😊     |       😊    |       😊    |       😊    |       😊    |      😊     |      😊     |  
 | Pablo M.  |     😊      |     😊      |      😊     |     😊      |      😄     |       😐    |      😐     |   
 | Samuel    |      😄     |      😄     |      😐     |      😄     |       😊    |    😊       |       😄    | 
+
+
+# Semana 07 de mayo al 13 de mayo de 2024. (Primera semana WPL)
+
+| Miembro   |   Martes   |   Miércoles|  Jueves   |  Viernes  |  Sábado   |  Domingo  |  Lunes |
+|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
+| Adrián    |           |           |           |           |           |       |           |  
+| Antonio   |      😊    |       😊 |         |        |         |      😊  |     😊    | 
+| Alex      |           |           |           |           |           |           |           |
+| Álvaro    |           |           |           |           |           |           |           |
+| Diego     |           |           |           |           |           |           |           |
+| Fran      |           |           |           |           |           |           |           |
+| Javier    |           |           |           |           |           |           |           |
+| Joaquín   |          |           |           |           |           |           |           |
+| José Luis |            |            |           |            |           |           |            | 
+| Pablo C.  |           |           |           |           |           |           |           |  
+| Pablo M.  |           |           |           |           |           |           |           |   
+| Samuel    |           |           |           |           |           |           |           | 
