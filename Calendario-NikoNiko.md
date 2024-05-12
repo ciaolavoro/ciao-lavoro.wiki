@@ -141,7 +141,7 @@ Algunas de las emociones:
 | Antonio   |      😊    |       😊 |         |        |         |      😊  |     😊    | 
 | Alex      |           |           |           |           |           |           |           |
 | Álvaro    |       😊    |       😊    |          |     😊      |          |          😊|        😊   |
-| Diego     |           |           |           |           |           |           |           |
+| Diego     |      😊     |      😊     |      😊     |      😫     |      😐     |    😴       |      😊     |
 | Fran      |           |           |           |           |           |           |           |
 | Javier    |        😊   |   😊        |   😊        |    😊       |        😊   |      😊     |      😊     |
 | Joaquín   |          |           |           |           |           |           |           |
